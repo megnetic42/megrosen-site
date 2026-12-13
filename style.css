@@ -207,6 +207,7 @@ blockquote .caption a { color: var(--ink); }
 /* Gallery page */
 .gallery-sec { padding-top: calc(var(--sec-pad) + 8px); padding-bottom: calc(var(--sec-pad) + 8px); }
 .strips { display: flex; flex-wrap: wrap; gap: 40px; }
+.strips[data-gap="20"] { gap: 20px; }
 .strip-item { display: block; flex: 0 0 auto; }
 .strip-item img, .masonry-item img { width: 100%; height: 100%; object-fit: cover; cursor: zoom-in; }
 .masonry { display: grid; grid-template-columns: repeat(6, 1fr); gap: 20px; }

@@ -113,7 +113,7 @@
   function justify(strip) {
     const items = [...strip.querySelectorAll('.strip-item')];
     if (innerWidth <= 767) { items.forEach(it => { it.style.width = ''; it.style.height = ''; }); return; }
-    const W = strip.clientWidth, gap = 40, target = W * 0.38;
+    const W = strip.clientWidth, gap = parseFloat(strip.dataset.gap) || 40, target = W * 0.38;
     const ar = items.map(it => parseFloat(it.dataset.ar) || 1.5);
     // Choose row breaks that keep every row close to the target height
     const n = ar.length, best = new Array(n + 1).fill(Infinity), from = new Array(n + 1);
