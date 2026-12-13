@@ -127,8 +127,13 @@
         if (cost < best[j]) { best[j] = cost; from[j] = i; }
       }
     }
-    const rows = [];
-    for (let j = n; j > 0; j = from[j]) rows.unshift([from[j], j]);
+    let rows = [];
+    if (strip.dataset.rows) { // the exact rows Squarespace used
+      let i = 0;
+      strip.dataset.rows.split(',').map(Number).forEach(c => { rows.push([i, Math.min(i + c, n)]); i += c; });
+    } else {
+      for (let j = n; j > 0; j = from[j]) rows.unshift([from[j], j]);
+    }
     rows.forEach(([i, j]) => {
       let sum = 0; for (let k = i; k < j; k++) sum += ar[k];
       const h = (W - gap * (j - i - 1)) / sum;
