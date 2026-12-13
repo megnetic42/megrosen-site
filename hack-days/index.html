@@ -6,6 +6,7 @@
 <title>Hack Days — Meg Rosen</title>
 <meta name="description" content="Portfolio website for Meg Rosen, a designer of brands and experiences living in Vancouver, BC. Ex Shopify, now an independent visual designer focused on creating beautiful and strategic brands for hire.">
 <link rel="canonical" href="https://www.megrosen.me/hack-days/">
+<meta property="og:site_name" content="Meg Rosen">
 <meta property="og:title" content="Hack Days — Meg Rosen">
 <meta property="og:description" content="Portfolio website for Meg Rosen, a designer of brands and experiences living in Vancouver, BC. Ex Shopify, now an independent visual designer focused on creating beautiful and strategic brands for hire.">
 <meta property="og:url" content="https://www.megrosen.me/hack-days/">
@@ -15,50 +16,54 @@
 <link rel="icon" href="/images/site/meg-2022.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <a class="logo" href="/"><img src="/images/site/meg-2022.png" alt="Meg Rosen"></a>
-  <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
-  <nav id="nav" class="nav">
+  <nav class="nav" aria-label="Main">
     <ul>
       <li><a href="/">Home</a></li>
       <li><a href="/teaching/">Teaching</a></li>
-      <li class="has-sub"><span class="is-current">Work</span><ul class="sub"><li><a href="/woo-commerce/">Woo</a></li><li><a href="/field-less/">Fieldless</a></li><li><a href="/hack-days/" aria-current=page>Hack Days</a></li><li><a href="/rnd-summit/">RnD Summit</a></li><li><a href="/liquid-cheetsheet/">Liquid Cheatsheet</a></li></ul></li>
+      <li class="folder"><button type="button" class="folder-title is-current" aria-expanded="false">Work</button><ul class="folder-menu"><li><a href="/woo-commerce/">Woo</a></li><li><a href="/field-less/">Fieldless</a></li><li><a href="/hack-days/" aria-current="page">Hack Days</a></li><li><a href="/rnd-summit/">RnD Summit</a></li><li><a href="/liquid-cheetsheet/">Liquid Cheatsheet</a></li></ul></li>
       <li><a href="/gallery/">Gallery</a></li>
       <li><a href="/about/">About</a></li>
     </ul>
   </nav>
+  <button type="button" class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
 </header>
+<div class="mobile-menu" id="mobile-menu" hidden>
+  <div class="mobile-panel mobile-main">
+    <a href="/">Home</a>
+    <a href="/teaching/">Teaching</a>
+    <button type="button" class="mobile-open-work">Work <span class="chev" aria-hidden="true"></span></button>
+    <a href="/gallery/">Gallery</a>
+    <a href="/about/">About</a>
+  </div>
+  <div class="mobile-panel mobile-work">
+    <button type="button" class="mobile-back"><span class="chev back" aria-hidden="true"></span> Back</button>
+    <ul><li><a href="/woo-commerce/">Woo</a></li><li><a href="/field-less/">Fieldless</a></li><li><a href="/hack-days/">Hack Days</a></li><li><a href="/rnd-summit/">RnD Summit</a></li><li><a href="/liquid-cheetsheet/">Liquid Cheatsheet</a></li></ul>
+  </div>
+</div>
 <main id="main">
 
-<p class="eyebrow">Hack Days, Shopify</p>
-<h1>Staying relevant. Evolving cultural programs at a high-growth company.</h1>
-<div class="intro">
-<div class="prose"><p>Hack Days is a beloved tradition at Shopify, taking place over two days once per quarter. Employees step aside from their day-to-day work to ‘hack’ on a new problem in hopes of becoming the next Hack Days Champion. Hack Days keeps innovation alive and well. Projects have gone on to become fully-fledged products of their own, like our Point-of-Sale system, flash sale app Frenzy, and carbon offsetting during checkout. It’s a high-impact culture program and a ton of fun</p>
-<h3>The problem</h3><p>Anecdotally, the buzz and excitement surrounding Hack Days felt like it was dwindling. I started digging into the data with a fellow Culture teammate Lisa Madokoro. It confirmed the number of projects and participants had flat-lined over the past year, despite the company growing like gangbusters over the same timeframe. We kicked off a research project to help us answer why—why had Hack Days lost its mojo?</p>
-<h3>Barriers to participation</h3><p>As Shopify grew and scaled across offices, timezones and opened up to remote working, the Hack Days format hadn’t evolved to keep up. Lisa compiled a list of <em>barriers to participation</em>. It included things like hard to find suitable projects, not enough time, support from leadership was lacking, too hard to win. The incentive to participate just wasn’t enough to pull many away from their regular work.</p></div>
-<div class="roles"><strong>My roles</strong><br>Art Direction<br>UX Research<br>Product Design<br>Product Management</div>
-</div>
-<figure><div class="grid-2"><img src="/images/hack-days/img_2474.jpeg" alt="" loading="lazy"><img src="/images/hack-days/img_2477.jpeg" alt="" loading="lazy"></div><figcaption>Whiteboards from an early kick-off sprint.</figcaption></figure>
-<div class="prose"><h3>Process</h3><p>We pulled together a group of people who had a vested interest in Hack Days. We aligned on a definition for Hack Days to help clarify and communicate its purpose, setting the stage to brainstorm ideas for tackling some of the barriers. We plotted the ideas onto an impact/effort matrix to help figure out which ones to start with first. And since Hack Days happens once a quarter, we’d iteratively chip away at them and measure the changes' impact on participation.</p>
-<h3>The App</h3><p>First up was the Hack Days App, the central portal where Shopifolk go to create and signup for projects. It’s also where people eventually went to vote for their favourites. The app already existed but was in major need of an overhaul to bring it up to code. Jess Joly and Christopher Bolton were two superstar devs up for the task. I eventually recruited some side-of-the-desk content writing from Tamsin Douglas too. We practically had an entire product team, with me acting as a product manager and designer.</p><p>We updated the app to React and applied Shopify’s excellent new design system <a href="https://polaris.shopify.com"><em>Polaris</em></a>. We connected it to our internal backend, which meant everyone would have a record of their participation and see what other people had worked on and what projects won, i.e. increase visibility across the org. We improved the flow for finding and signing up for a project and eased communication between team members.</p></div>
-<blockquote><p>Hack Days keeps Shopify’s culture of innovation and experimentation alive while connecting Shopifolk across teams and regions. By coming together to solve problems outside their day-to-day, Shopifolk learn and have fun while producing something that will help make Shopify better.</p><cite>Hack Days defined</cite></blockquote>
-<figure><div class="stack"><img src="/images/hack-days/hd24---before---wireflow.png" alt="" loading="lazy"></div><figcaption>Wireflows (a mashup of a wireframe and UX flow) for the Hack Days App</figcaption></figure>
-<div class="prose"><h3>Landing page</h3><p>The week leading up to Hack Days, we’d open up the app for projects and team recruitment. I wanted to build hype in any way possible to encourage participation. So we created a fun landing page for the app. Floating around the page were 3D blocks, one for each project. As Hack Days approached, the number of floating blocks would grow and grow. The landing page was displayed across all prominent office TV screens, reminding people to ‘get on it!’</p>
-<h3>Branding</h3><p>Given that the Hack Days App and the program would be getting a refresh, the brand needed one too. When people saw it, they would immediately understand ‘oh, this is exciting and new!’. Chris Langer, another designer on the Culture Team, came through with the visuals under my brief of ‘use blocks please’. I liked the idea of blocks because they’re playful—you can build almost anything with them, they’re full of potential—they represented what Hack Days was all about.</p><p>To help build excitement around Hack Days, we applied the brand to special Hack Days beer cans, coasters, posters, stickers, and enamel pins. I even had a custom trophy made. It was CNC machined blocks floating and spinning on top of one another using recessed magnets. It would reside at Shopify HQ for all to see, and winning projects would have their names engraved forevermore.</p></div>
-<figure><div class="stack"><img src="/images/hack-days/hackdays-logo-wiggle.gif" alt="" loading="lazy"></div>
-<div class="grid-3"><img src="/images/hack-days/coasters.jpg" alt="" loading="lazy"><img src="/images/hack-days/pin.jpg" alt="" loading="lazy"><img src="/images/hack-days/beer.jpg" alt="" loading="lazy"><img src="/images/hack-days/sticker.jpg" alt="" loading="lazy"><img src="/images/hack-days/poster.jpg" alt="" loading="lazy"></div>
-<figcaption>All the marketing and brand applications!</figcaption></figure>
-<div class="prose"><h3>Results</h3><p>With the new app and hype leading up to the event, we saw a ~33% increase in participation at the following Hack Days. Huzzah! The App was a big win, it lay the groundwork for us to start tweaking the rest of the program.</p></div>
-<!-- The Squarespace page had a trophy video here ("The Hack Days trophy — take it for a spin!"). Add it back with a <video> tag once you have the file. -->
-<hr><section class="next">
-<p class="eyebrow">Read my next case study</p>
-<a class="card" href="/rnd-summit/"><img src="/images/rnd-summit/rndsummit2019-brandguide-v4_page_01.jpg" alt="" loading="lazy"><h3>Making the complex simple with the help of a thoughtful brand system.</h3><span class="card-label">RnD Summit, Shopify</span></a>
-</section>
+<section class="sec page-head "><div class="wrap"><div class="col-54"><p class="lead eyebrow">Hack Days, Shopify</p><h1>Staying relevant. Evolving cultural programs at a high-growth company.</h1></div></div></section>
+<section class="sec "><div class="wrap"><div class="cols"><div class="col-main"><p>Hack Days is a beloved tradition at Shopify, taking place over two days once per quarter. Employees step aside from their day-to-day work to ‘hack’ on a new problem in hopes of becoming the next Hack Days Champion. Hack Days keeps innovation alive and well. Projects have gone on to become fully-fledged products of their own, like our Point-of-Sale system, flash sale app Frenzy, and carbon offsetting during checkout. It’s a high-impact culture program and a ton of fun</p><p><strong>The problem</strong></p><p>Anecdotally, the buzz and excitement surrounding Hack Days felt like it was dwindling. I started digging into the data with a fellow Culture teammate Lisa Madokoro. It confirmed the number of projects and participants had flat-lined over the past year, despite the company growing like gangbusters over the same timeframe. We kicked off a research project to help us answer why—why had Hack Days lost its mojo?</p><p><strong>Barriers to participation</strong></p><p>As Shopify grew and scaled across offices, timezones and opened up to remote working, the Hack Days format hadn’t evolved to keep up. Lisa compiled a list of <em>barriers to participation</em>. It included things like hard to find suitable projects, not enough time, support from leadership was lacking, too hard to win. The incentive to participate just wasn’t enough to pull many away from their regular work.</p></div><div class="col-side"><p class="roles"><strong>My roles</strong><br>Art Direction<br>UX Research<br>Product Design<br>Product Management</p></div></div></div></section>
+<section class="sec img-sec"><div class="wrap"><div class="pair-40-56"><figure class=""><img src="/images/hack-days/img_2474.jpeg" alt="" loading="lazy"><figcaption>Whiteboards from an early kick-off sprint.</figcaption></figure><figure class=""><img src="/images/hack-days/img_2477.jpeg" alt="" loading="lazy"></figure></div></div></section>
+<section class="sec "><div class="wrap"><div class="cols"><div class="col-main"><p><strong>Process</strong></p><p>We pulled together a group of people who had a vested interest in Hack Days. We aligned on a definition for Hack Days to help clarify and communicate its purpose, setting the stage to brainstorm ideas for tackling some of the barriers. We plotted the ideas onto an impact/effort matrix to help figure out which ones to start with first. And since Hack Days happens once a quarter, we’d iteratively chip away at them and measure the changes' impact on participation.</p><p><strong>The App</strong></p><p>First up was the Hack Days App, the central portal where Shopifolk go to create and signup for projects. It’s also where people eventually went to vote for their favourites. The app already existed but was in major need of an overhaul to bring it up to code. Jess Joly and Christopher Bolton were two superstar devs up for the task. I eventually recruited some side-of-the-desk content writing from Tamsin Douglas too. We practically had an entire product team, with me acting as a product manager and designer.</p><p>We updated the app to React and applied Shopify’s excellent new design system <a href="https://polaris.shopify.com"><em>Polaris</em></a>. We connected it to our internal backend, which meant everyone would have a record of their participation and see what other people had worked on and what projects won, i.e. increase visibility across the org. We improved the flow for finding and signing up for a project and eased communication between team members.</p></div><div class="col-side"><blockquote><h4>Hack Days keeps Shopify’s culture of innovation and experimentation alive while connecting Shopifolk across teams and regions. By coming together to solve problems outside their day-to-day, Shopifolk learn and have fun while producing something that will help make Shopify better.</h4><p class="caption">Hack Days defined</p></blockquote></div></div></div></section>
+<section class="sec img-sec"><div class="wrap"><div class="col-87"><figure class=""><img src="/images/hack-days/hd24---before---wireflow.png" alt="" loading="lazy"><figcaption>Wireflows (a mashup of a wireframe and UX flow) for the Hack Days App</figcaption></figure></div></div></section>
+<section class="sec "><div class="wrap"><div class="col-49"><p><strong>Landing page</strong></p><p>The week leading up to Hack Days, we’d open up the app for projects and team recruitment. I wanted to build hype in any way possible to encourage participation. So we created a fun landing page for the app. Floating around the page were 3D blocks, one for each project. As Hack Days approached, the number of floating blocks would grow and grow. The landing page was displayed across all prominent office TV screens, reminding people to ‘get on it!’</p></div></div></section>
+<section class="sec hero-bg hero-full video-sec"><video class="bg-img" src="/images/hack-days/hackdays-landing-page.mp4" autoplay muted loop playsinline preload="metadata"></video></section>
+<section class="sec "><div class="wrap"><div class="col-54"><p><strong>Branding</strong></p><p>Given that the Hack Days App and the program would be getting a refresh, the brand needed one too. When people saw it, they would immediately understand ‘oh, this is exciting and new!’. Chris Langer, another designer on the Culture Team, came through with the visuals under my brief of ‘use blocks please’. I liked the idea of blocks because they’re playful—you can build almost anything with them, they’re full of potential—they represented what Hack Days was all about.</p><p>To help build excitement around Hack Days, we applied the brand to special Hack Days beer cans, coasters, posters, stickers, and enamel pins. I even had a custom trophy made. It was CNC machined blocks floating and spinning on top of one another using recessed magnets. It would reside at Shopify HQ for all to see, and winning projects would have their names engraved forevermore.</p></div></div></section>
+<section class="sec img-sec"><div class="wrap"><figure><div class="grid-3x2"><img src="/images/hack-days/hackdays-logo-wiggle.gif" alt="" loading="lazy"><img src="/images/hack-days/pin.jpg" alt="" loading="lazy"><img src="/images/hack-days/sticker.jpg" alt="" loading="lazy"><img src="/images/hack-days/coasters.jpg" alt="" loading="lazy"><img src="/images/hack-days/beer.jpg" alt="" loading="lazy"><img src="/images/hack-days/poster.jpg" alt="" loading="lazy"></div><figcaption>All the marketing and brand applications!</figcaption></figure></div></section>
+<section class="sec "><div class="wrap"><div class="col-54"><p><strong>Results</strong></p><p>With the new app and hype leading up to the event, we saw a ~33% increase in participation at the following Hack Days. Huzzah! The App was a big win, it lay the groundwork for us to start tweaking the rest of the program.</p><figure class=""><img src="/images/hack-days/hd-trophy.jpg" alt="" loading="lazy"><figcaption>The Hack Days trophy — take it for a spin!</figcaption></figure></div></div></section>
+<section class="sec next-sec"><div class="wrap"><hr><div class="col-48 next">
+<p class="lead">Read my next case study:</p>
+<a class="next-card" href="/rnd-summit/"><img src="/images/home/rnd-summit-home.jpg" alt="" loading="lazy"><h3>Making the complex simple with the help of a thoughtful brand system.</h3><span class="link">RnD Summit, Shopify</span></a>
+</div></div></section>
 
 </main>
 <footer class="site-footer">

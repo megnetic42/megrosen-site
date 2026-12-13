@@ -6,6 +6,7 @@
 <title>Woo — Meg Rosen</title>
 <meta name="description" content="Portfolio website for Meg Rosen, a designer of brands and experiences living in Vancouver, BC. Ex Shopify, now an independent visual designer focused on creating beautiful and strategic brands for hire.">
 <link rel="canonical" href="https://www.megrosen.me/woo-commerce/">
+<meta property="og:site_name" content="Meg Rosen">
 <meta property="og:title" content="Woo — Meg Rosen">
 <meta property="og:description" content="Portfolio website for Meg Rosen, a designer of brands and experiences living in Vancouver, BC. Ex Shopify, now an independent visual designer focused on creating beautiful and strategic brands for hire.">
 <meta property="og:url" content="https://www.megrosen.me/woo-commerce/">
@@ -15,42 +16,51 @@
 <link rel="icon" href="/images/site/meg-2022.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <a class="logo" href="/"><img src="/images/site/meg-2022.png" alt="Meg Rosen"></a>
-  <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
-  <nav id="nav" class="nav">
+  <nav class="nav" aria-label="Main">
     <ul>
       <li><a href="/">Home</a></li>
       <li><a href="/teaching/">Teaching</a></li>
-      <li class="has-sub"><span class="is-current">Work</span><ul class="sub"><li><a href="/woo-commerce/" aria-current=page>Woo</a></li><li><a href="/field-less/">Fieldless</a></li><li><a href="/hack-days/">Hack Days</a></li><li><a href="/rnd-summit/">RnD Summit</a></li><li><a href="/liquid-cheetsheet/">Liquid Cheatsheet</a></li></ul></li>
+      <li class="folder"><button type="button" class="folder-title is-current" aria-expanded="false">Work</button><ul class="folder-menu"><li><a href="/woo-commerce/" aria-current="page">Woo</a></li><li><a href="/field-less/">Fieldless</a></li><li><a href="/hack-days/">Hack Days</a></li><li><a href="/rnd-summit/">RnD Summit</a></li><li><a href="/liquid-cheetsheet/">Liquid Cheatsheet</a></li></ul></li>
       <li><a href="/gallery/">Gallery</a></li>
       <li><a href="/about/">About</a></li>
     </ul>
   </nav>
+  <button type="button" class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
 </header>
+<div class="mobile-menu" id="mobile-menu" hidden>
+  <div class="mobile-panel mobile-main">
+    <a href="/">Home</a>
+    <a href="/teaching/">Teaching</a>
+    <button type="button" class="mobile-open-work">Work <span class="chev" aria-hidden="true"></span></button>
+    <a href="/gallery/">Gallery</a>
+    <a href="/about/">About</a>
+  </div>
+  <div class="mobile-panel mobile-work">
+    <button type="button" class="mobile-back"><span class="chev back" aria-hidden="true"></span> Back</button>
+    <ul><li><a href="/woo-commerce/">Woo</a></li><li><a href="/field-less/">Fieldless</a></li><li><a href="/hack-days/">Hack Days</a></li><li><a href="/rnd-summit/">RnD Summit</a></li><li><a href="/liquid-cheetsheet/">Liquid Cheatsheet</a></li></ul>
+  </div>
+</div>
 <main id="main">
 
-<p class="eyebrow">Woo Commerce Brand, Automattic</p>
-<h1>Woo Hoo! A brand evolution worth celebrating.</h1>
-<img class="wide" src="/images/woo-commerce/brand-design-blog-hero.webp" alt="">
-<div class="intro">
-<div class="prose"><p>The original WooCommerce logo, assembled in PowerPoint during the company’s early startup days, carried the brand impressively far. Yet with Woo’s unprecedented growth and maturity, it was clear the visual identity needed to evolve alongside its ambitions. The logo, colour palette, and supporting visuals no longer reflected the product's or the community's maturity, confidence, or energy. It was time for a refresh.</p></div>
-<div class="roles"><strong>My roles</strong><br>Art Direction<br>Design</div>
-</div>
-<div class="stack"><img src="/images/woo-commerce/01-animation-a-1920x1080-1.webp" alt="" loading="lazy"><img src="/images/woo-commerce/oldwoo2.jpg" alt="" loading="lazy"></div>
-<div class="prose"><p>Our goal was to evolve the brand, not reinvent it. Like the post outlines, we wanted to honour the legacy Woo “speech bubble” while modernizing every element around it to feel more cohesive, scalable, and ownable. We conducted visual audits, explored logo refinements, type systems, and motion principles, and iterated across hundreds of design directions. Central to the process was defining the why behind every design decision—what we kept, what we refined, and what we let go.</p><p>The team established new foundations: a warmer, more flexible colour system; refined wordmark proportions for better legibility; an expanded iconography and illustration style; and guidelines for motion, photography, and spatial use that reflected Woo’s balance of playfulness and professionalism. I contributed to design direction, documentation, and rollout planning to ensure the updated system could flex across product, marketing, and community touchpoints.</p></div>
-<blockquote><p>We designed this brand to stand out from our competitors in how we look, what we believe, and how we communicate our value. It’s a reflection of the exciting future we’re building.</p><cite>Tamara Niesen, CMO, WooCommerce<br><a href="https://woocommerce.com/posts/introducing-the-new-woo-brand/">Introducing the new Woo: A revitalized brand for a new commerce landscape</a></cite></blockquote>
-<div class="stack"><img src="/images/woo-commerce/logos-1.png" alt="" loading="lazy"><img src="/images/woo-commerce/logo-build.webp" alt="" loading="lazy"></div>
-<div class="prose"><p>We launched the refreshed identity in tandem with a new brand site and messaging framework. The updated logo family and colour palette unified the ecosystem across extensions, documentation, and campaigns. The refresh also introduced expressive type pairings and motion language to give Woo’s personality more energy and life—capturing what made Woo beloved while aligning it with Automattic’s broader design system.</p><p>The new Woo identity landed as both familiar and fresh—instantly recognizable, but unmistakably evolved. Internally, it reignited pride in the brand; externally, it signalled Woo’s continued leadership in open-source commerce. The refreshed system improved accessibility, streamlined asset creation, and created a more cohesive visual experience across platforms.</p><p>This rebrand wasn’t about chasing trends. It was about designing for longevity—building a system that could flex as WooCommerce’s future growth unfolded.</p></div>
-<hr><section class="next">
-<p class="eyebrow">Read my next case study</p>
-<a class="card" href="/field-less/"><img src="/images/field-less/fieldless-superior-spinach-farm-2.jpg" alt="" loading="lazy"><h3>From startup to shelf. Designing a sustainable future for Canadian food.</h3><span class="card-label">Fieldless Farms</span></a>
-</section>
+<section class="sec page-head "><div class="wrap"><div class="col-54"><p class="lead eyebrow">Woo Commerce Brand, Automattic</p><h1>Woo Hoo! A brand evolution worth celebrating.</h1></div></div></section>
+<section class="sec hero-bg hero-full"><img src="/images/woo-commerce/brand-design-blog-hero.webp" alt="" class="bg-img"></section>
+<section class="sec "><div class="wrap"><div class="cols"><div class="col-main"><p>The original WooCommerce logo, assembled in PowerPoint during the company’s early startup days, carried the brand impressively far. Yet with Woo’s unprecedented growth and maturity, it was clear the visual identity needed to evolve alongside its ambitions. The logo, colour palette, and supporting visuals no longer reflected the product's or the community's maturity, confidence, or energy. It was time for a refresh.</p></div><div class="col-side"><p class="roles"><strong>My roles</strong><br>Art Direction<br>Design</p></div></div></div></section>
+<section class="sec img-sec"><div class="wrap"><div class="pair inset crop"><img src="/images/woo-commerce/01-animation-a-1920x1080-1.webp" alt="" loading="lazy"><img src="/images/woo-commerce/oldwoo2.jpg" alt="" loading="lazy"></div></div></section>
+<section class="sec "><div class="wrap"><div class="cols"><div class="col-main"><p>Our goal was to evolve the brand, not reinvent it. Like the post outlines, we wanted to honour the legacy Woo “speech bubble” while modernizing every element around it to feel more cohesive, scalable, and ownable. We conducted visual audits, explored logo refinements, type systems, and motion principles, and iterated across hundreds of design directions. Central to the process was defining the why behind every design decision—what we kept, what we refined, and what we let go.</p><p>The team established new foundations: a warmer, more flexible colour system; refined wordmark proportions for better legibility; an expanded iconography and illustration style; and guidelines for motion, photography, and spatial use that reflected Woo’s balance of playfulness and professionalism. I contributed to design direction, documentation, and rollout planning to ensure the updated system could flex across product, marketing, and community touchpoints.</p></div><div class="col-side"><blockquote><h4>We designed this brand to stand out from our competitors in how we look, what we believe, and how we communicate our value. It’s a reflection of the exciting future we’re building.</h4><p class="caption">Tamara Niesen, CMO, WooCommerce<br><a href="https://woocommerce.com/posts/introducing-the-new-woo-brand/">Introducing the new Woo: A revitalized brand for a new commerce landscape</a></p></blockquote></div></div></div></section>
+<section class="sec img-sec"><div class="wrap"><div class="pair inset crop"><img src="/images/woo-commerce/logos-1.png" alt="" loading="lazy"><img src="/images/woo-commerce/logo-build.webp" alt="" loading="lazy"></div></div></section>
+<section class="sec "><div class="wrap"><div class="cols"><div class="col-main"><p>We launched the refreshed identity in tandem with a new brand site and messaging framework. The updated logo family and colour palette unified the ecosystem across extensions, documentation, and campaigns. The refresh also introduced expressive type pairings and motion language to give Woo’s personality more energy and life—capturing what made Woo beloved while aligning it with Automattic’s broader design system.</p><p>The new Woo identity landed as both familiar and fresh—instantly recognizable, but unmistakably evolved. Internally, it reignited pride in the brand; externally, it signalled Woo’s continued leadership in open-source commerce. The refreshed system improved accessibility, streamlined asset creation, and created a more cohesive visual experience across platforms.</p><p>This rebrand wasn’t about chasing trends. It was about designing for longevity—building a system that could flex as WooCommerce’s future growth unfolded.</p></div><div class="col-side"></div></div></div></section>
+<section class="sec next-sec"><div class="wrap"><hr><div class="col-48 next">
+<p class="lead">Read my next case study:</p>
+<a class="next-card" href="/field-less/"><img src="/images/field-less/fieldless-fu.png" alt="" loading="lazy"><h3>From startup to shelf. Designing a sustainable future for Canadian food.</h3><span class="link">Fieldless Farms</span></a>
+</div></div></section>
 
 </main>
 <footer class="site-footer">

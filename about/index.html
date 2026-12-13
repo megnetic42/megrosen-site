@@ -6,6 +6,7 @@
 <title>About — Meg Rosen</title>
 <meta name="description" content="Portfolio website for Meg Rosen, a designer of brands and experiences living in Vancouver, BC. Ex Shopify, now an independent visual designer focused on creating beautiful and strategic brands for hire.">
 <link rel="canonical" href="https://www.megrosen.me/about/">
+<meta property="og:site_name" content="Meg Rosen">
 <meta property="og:title" content="About — Meg Rosen">
 <meta property="og:description" content="Portfolio website for Meg Rosen, a designer of brands and experiences living in Vancouver, BC. Ex Shopify, now an independent visual designer focused on creating beautiful and strategic brands for hire.">
 <meta property="og:url" content="https://www.megrosen.me/about/">
@@ -15,33 +16,41 @@
 <link rel="icon" href="/images/site/meg-2022.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <a class="logo" href="/"><img src="/images/site/meg-2022.png" alt="Meg Rosen"></a>
-  <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
-  <nav id="nav" class="nav">
+  <nav class="nav" aria-label="Main">
     <ul>
       <li><a href="/">Home</a></li>
       <li><a href="/teaching/">Teaching</a></li>
-      <li class="has-sub"><span>Work</span><ul class="sub"><li><a href="/woo-commerce/">Woo</a></li><li><a href="/field-less/">Fieldless</a></li><li><a href="/hack-days/">Hack Days</a></li><li><a href="/rnd-summit/">RnD Summit</a></li><li><a href="/liquid-cheetsheet/">Liquid Cheatsheet</a></li></ul></li>
+      <li class="folder"><button type="button" class="folder-title" aria-expanded="false">Work</button><ul class="folder-menu"><li><a href="/woo-commerce/">Woo</a></li><li><a href="/field-less/">Fieldless</a></li><li><a href="/hack-days/">Hack Days</a></li><li><a href="/rnd-summit/">RnD Summit</a></li><li><a href="/liquid-cheetsheet/">Liquid Cheatsheet</a></li></ul></li>
       <li><a href="/gallery/">Gallery</a></li>
       <li><a href="/about/" aria-current="page">About</a></li>
     </ul>
   </nav>
+  <button type="button" class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
 </header>
+<div class="mobile-menu" id="mobile-menu" hidden>
+  <div class="mobile-panel mobile-main">
+    <a href="/">Home</a>
+    <a href="/teaching/">Teaching</a>
+    <button type="button" class="mobile-open-work">Work <span class="chev" aria-hidden="true"></span></button>
+    <a href="/gallery/">Gallery</a>
+    <a href="/about/">About</a>
+  </div>
+  <div class="mobile-panel mobile-work">
+    <button type="button" class="mobile-back"><span class="chev back" aria-hidden="true"></span> Back</button>
+    <ul><li><a href="/woo-commerce/">Woo</a></li><li><a href="/field-less/">Fieldless</a></li><li><a href="/hack-days/">Hack Days</a></li><li><a href="/rnd-summit/">RnD Summit</a></li><li><a href="/liquid-cheetsheet/">Liquid Cheatsheet</a></li></ul>
+  </div>
+</div>
 <main id="main">
 
-<div class="about">
-<div class="prose">
-<h1>A bit about me</h1>
-<p>I’ve never fit neatly into the box of a “graphic designer.” My entrepreneurial spirit drives me to take ownership, explore beyond my scope, and approach every project as both an experiment and an opportunity to learn. I’m a problem solver at heart, equally comfortable in the messy middle of strategy, craft, and collaboration.</p><p>After nearly two decades in design—building brands, products, and experiences that connect—I’m now extending that same curiosity into education. As I train to become a teacher, I see countless parallels between design and learning: both are about empathy, experimentation, and helping others see what’s possible.</p><p>Outside of work, I find balance in the natural world. I love travelling with my family, tending to my garden, working with clay, and helping <a href="https://webuildahome.ca">build resilient, energy-efficient homes</a>.</p><p>I remain open to select freelance projects in <strong>brand design, art direction, and product design</strong>—especially those that value craft, the human touch, and purpose.</p><p><a href="https://www.linkedin.com/in/megrosen">LinkedIn</a> · <a href="https://dribbble.com/megnrosen">Dribbble</a></p>
-</div>
-<img src="/images/about/meg-trans.png" alt="Meg Rosen">
-</div>
+<section class="sec page-head about-sec"><div class="wrap"><p class="lead">A bit about me</p><div class="about"><div class="about-text"><p>I’ve never fit neatly into the box of a “graphic designer.” My entrepreneurial spirit drives me to take ownership, explore beyond my scope, and approach every project as both an experiment and an opportunity to learn. I’m a problem solver at heart, equally comfortable in the messy middle of strategy, craft, and collaboration.</p><p>After nearly two decades in design—building brands, products, and experiences that connect—I’m now extending that same curiosity into education. As I train to become a teacher, I see countless parallels between design and learning: both are about empathy, experimentation, and helping others see what’s possible.</p><p>Outside of work, I find balance in the natural world. I love travelling with my family, tending to my garden, working with clay, and helping <a href="https://webuildahome.ca">build resilient, energy-efficient homes</a>.</p><p>I remain open to select freelance projects in <strong>brand design, art direction, and product design</strong>—especially those that value craft, the human touch, and purpose.</p><p class="social"><a href="https://www.linkedin.com/in/megrosen" aria-label="LinkedIn"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32"/><text x="32" y="41" text-anchor="middle" font-size="26" font-weight="700" font-family="Arial, sans-serif" fill="currentColor">in</text></svg></a><a href="https://dribbble.com/megnrosen" aria-label="Dribbble"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32"/><g fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="32" cy="32" r="13"/><path d="M23 22c6 6 13 18 15 23M19 34c8-2 18-6 24-12M26 20c8 2 14 8 19 16"/></g></svg></a></p></div><img src="/images/about/meg-trans.png" alt="Illustrated portrait of Meg Rosen" loading="lazy"></div></div></section>
 
 </main>
 <footer class="site-footer">

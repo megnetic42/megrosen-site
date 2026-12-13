@@ -6,6 +6,7 @@
 <title>Meg Rosen</title>
 <meta name="description" content="Portfolio website for Meg Rosen, a designer of brands and experiences living in Vancouver, BC. Ex Shopify, now an independent visual designer focused on creating beautiful and strategic brands for hire.">
 <link rel="canonical" href="https://www.megrosen.me/">
+<meta property="og:site_name" content="Meg Rosen">
 <meta property="og:title" content="Meg Rosen">
 <meta property="og:description" content="Portfolio website for Meg Rosen, a designer of brands and experiences living in Vancouver, BC. Ex Shopify, now an independent visual designer focused on creating beautiful and strategic brands for hire.">
 <meta property="og:url" content="https://www.megrosen.me/">
@@ -15,30 +16,43 @@
 <link rel="icon" href="/images/site/meg-2022.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <a class="logo" href="/"><img src="/images/site/meg-2022.png" alt="Meg Rosen"></a>
-  <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
-  <nav id="nav" class="nav">
+  <nav class="nav" aria-label="Main">
     <ul>
       <li><a href="/" aria-current="page">Home</a></li>
       <li><a href="/teaching/">Teaching</a></li>
-      <li class="has-sub"><span>Work</span><ul class="sub"><li><a href="/woo-commerce/">Woo</a></li><li><a href="/field-less/">Fieldless</a></li><li><a href="/hack-days/">Hack Days</a></li><li><a href="/rnd-summit/">RnD Summit</a></li><li><a href="/liquid-cheetsheet/">Liquid Cheatsheet</a></li></ul></li>
+      <li class="folder"><button type="button" class="folder-title" aria-expanded="false">Work</button><ul class="folder-menu"><li><a href="/woo-commerce/">Woo</a></li><li><a href="/field-less/">Fieldless</a></li><li><a href="/hack-days/">Hack Days</a></li><li><a href="/rnd-summit/">RnD Summit</a></li><li><a href="/liquid-cheetsheet/">Liquid Cheatsheet</a></li></ul></li>
       <li><a href="/gallery/">Gallery</a></li>
       <li><a href="/about/">About</a></li>
     </ul>
   </nav>
+  <button type="button" class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
 </header>
+<div class="mobile-menu" id="mobile-menu" hidden>
+  <div class="mobile-panel mobile-main">
+    <a href="/">Home</a>
+    <a href="/teaching/">Teaching</a>
+    <button type="button" class="mobile-open-work">Work <span class="chev" aria-hidden="true"></span></button>
+    <a href="/gallery/">Gallery</a>
+    <a href="/about/">About</a>
+  </div>
+  <div class="mobile-panel mobile-work">
+    <button type="button" class="mobile-back"><span class="chev back" aria-hidden="true"></span> Back</button>
+    <ul><li><a href="/woo-commerce/">Woo</a></li><li><a href="/field-less/">Fieldless</a></li><li><a href="/hack-days/">Hack Days</a></li><li><a href="/rnd-summit/">RnD Summit</a></li><li><a href="/liquid-cheetsheet/">Liquid Cheatsheet</a></li></ul>
+  </div>
+</div>
 <main id="main">
 
-<section class="hero"><h1>Hello and welcome. I’m Meg, a designer of brands and experiences living in beautiful Vancouver, BC.</h1></section>
-<p class="eyebrow">Some of my work</p>
-<div class="cards"><a class="card" href="/woo-commerce/"><img src="/images/woo-commerce/brand-design-blog-hero.webp" alt="" loading="lazy"><h2>Woo Hoo! A brand evolution worth celebrating.</h2><span class="card-label">Woo Commerce, Automattic</span></a><a class="card" href="/field-less/"><img src="/images/field-less/fieldless-superior-spinach-farm-2.jpg" alt="" loading="lazy"><h2>From startup to shelf. Designing a sustainable future for Canadian food.</h2><span class="card-label">Fieldless Farms</span></a><a class="card" href="/hack-days/"><img src="/images/site/hackdays-logo-wiggle-3x2.gif" alt="" loading="lazy"><h2>Staying relevant. Evolving cultural programs at a high-growth company.</h2><span class="card-label">Hack Days, Shopify</span></a><a class="card" href="/liquid-cheetsheet/"><img src="/images/liquid-cheetsheet/liquid-home-2.jpg" alt="" loading="lazy"><h2>A growth tool that makes it easy to cheat.</h2><span class="card-label">Liquid Cheatsheet, Shopify</span></a><a class="card" href="/rnd-summit/"><img src="/images/rnd-summit/rndsummit2019-brandguide-v4_page_01.jpg" alt="" loading="lazy"><h2>Making the complex simple with the help of a thoughtful brand system.</h2><span class="card-label">RnD Summit, Shopify</span></a></div>
-<p class="more"><a class="button" href="/gallery/">See even more of my work</a></p>
+<section class="sec home-hero"><div class="wrap"><div class="col-63"><h1>Hello and welcome. I’m Meg, a designer of brands and experiences living in beautiful Vancouver, BC.</h1></div></div></section>
+<section class="sec home-work"><div class="wrap"><p class="lead">Some of my work</p><div class="cards"><a class="card" href="/woo-commerce/"><div class="card-img"><img src="/images/home/02-animation-b-1920x1080_i1.webp" alt="" loading="lazy"></div><div class="card-text"><h2>Woo Hoo! A brand evolution worth celebrating.</h2><span class="link">Woo Commerce, Automattic</span></div></a><a class="card" href="/field-less/"><div class="card-img"><img src="/images/field-less/fieldless-fu.png" alt="" loading="lazy"></div><div class="card-text"><h2>From startup to shelf. Designing a sustainable future for Canadian food.</h2><span class="link">Fieldless Farms</span></div></a><a class="card" href="/hack-days/"><div class="card-img"><img src="/images/home/hackdays-logo-wiggle-3x2.gif" alt="" loading="lazy"></div><div class="card-text"><h2>Staying relevant. Evolving cultural programs at a high-growth company.</h2><span class="link">Hack Days, Shopify</span></div></a><a class="card" href="/liquid-cheetsheet/"><div class="card-img"><img src="/images/home/liquid-home-2.jpg" alt="" loading="lazy"></div><div class="card-text"><h2>A growth tool that makes it easy to cheat.</h2><span class="link">Liquid Cheatsheet, Shopify</span></div></a><a class="card" href="/rnd-summit/"><div class="card-img"><img src="/images/home/rnd-summit-home.jpg" alt="" loading="lazy"></div><div class="card-text"><h2>Making the complex simple with the help of a thoughtful brand system.</h2><span class="link">RnD Summit, Shopify</span></div></a></div></div></section>
+<section class="sec home-more"><div class="wrap"><p class="lead"><a href="/gallery/">See even more of my work</a></p></div></section>
 
 </main>
 <footer class="site-footer">

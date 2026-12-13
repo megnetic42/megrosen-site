@@ -1,6 +1,6 @@
 #!/bin/bash
-# Downloads every image from the old Squarespace site into this folder.
-# Run it from inside the megrosen-site folder:  bash download-images.sh
+# Downloads every image the site uses from the old Squarespace site into this folder.
+# Run it from anywhere:  bash download-images.sh
 # Safe to run more than once; it skips images already downloaded.
 cd "$(dirname "$0")"
 ok=0; fail=0
@@ -86,12 +86,17 @@ get "images/gallery/tshirt-2x.jpg" "https://images.squarespace-cdn.com/content/v
 get "images/hack-days/beer.jpg" "https://images.squarespace-cdn.com/content/v1/6208991163f4f061421c8e94/79495e90-0125-40f2-ac47-79ebaa13e9c2/beer.jpg"
 get "images/hack-days/coasters.jpg" "https://images.squarespace-cdn.com/content/v1/6208991163f4f061421c8e94/0e096a62-55c1-4750-a2cb-7894cf349aff/coasters.jpg"
 get "images/hack-days/hackdays-logo-wiggle.gif" "https://images.squarespace-cdn.com/content/v1/6208991163f4f061421c8e94/3691f75d-4256-4103-b243-56a1c30fa4ab/hackdays-logo-wiggle.gif"
+get "images/hack-days/hd-trophy.jpg" "https://images.squarespace-cdn.com/content/v1/6208991163f4f061421c8e94/a2ff5a9c-f846-410d-8301-9b71a6d1df4b/hd-trophy.jpg"
 get "images/hack-days/hd24---before---wireflow.png" "https://images.squarespace-cdn.com/content/v1/6208991163f4f061421c8e94/2dae71e5-1b8d-4418-8456-dca9d272cca7/HD24+-+before+-+wireflow.png"
 get "images/hack-days/img_2474.jpeg" "https://images.squarespace-cdn.com/content/v1/6208991163f4f061421c8e94/c523915f-5020-436b-91f4-6d7a352827a5/IMG_2474.jpeg"
 get "images/hack-days/img_2477.jpeg" "https://images.squarespace-cdn.com/content/v1/6208991163f4f061421c8e94/0b51636b-2384-4128-a356-098f4c3e4a60/IMG_2477.jpeg"
 get "images/hack-days/pin.jpg" "https://images.squarespace-cdn.com/content/v1/6208991163f4f061421c8e94/706998b4-a8ae-434d-a7fd-b3c8928126f0/pin.jpg"
 get "images/hack-days/poster.jpg" "https://images.squarespace-cdn.com/content/v1/6208991163f4f061421c8e94/7c487d2b-1212-4d45-aa36-748515cf036b/poster.jpg"
 get "images/hack-days/sticker.jpg" "https://images.squarespace-cdn.com/content/v1/6208991163f4f061421c8e94/8d197161-2ffa-44cd-977c-e0480a2999af/sticker.jpg"
+get "images/home/02-animation-b-1920x1080_i1.webp" "https://images.squarespace-cdn.com/content/v1/6208991163f4f061421c8e94/47639c38-5105-42ab-8f4e-06631b1e35af/02-animation-B-1920x1080_i1.gif.webp"
+get "images/home/hackdays-logo-wiggle-3x2.gif" "https://images.squarespace-cdn.com/content/v1/6208991163f4f061421c8e94/0c447335-1465-439b-80a8-aeb55c98f3e2/hackdays-logo-wiggle-3x2.gif"
+get "images/home/liquid-home-2.jpg" "https://images.squarespace-cdn.com/content/v1/6208991163f4f061421c8e94/3de131ef-2279-4afc-8480-33791877dcde/liquid-home-2.jpg"
+get "images/home/rnd-summit-home.jpg" "https://images.squarespace-cdn.com/content/v1/6208991163f4f061421c8e94/42e75b8c-79fd-4c47-9e61-5f6a15e35521/rnd-summit-home.jpg"
 get "images/liquid-cheetsheet/liquid-home-2.jpg" "https://images.squarespace-cdn.com/content/v1/6208991163f4f061421c8e94/a8d08b3d-1527-4b66-82cc-a6a8eea9eb66/liquid-home-2.jpg"
 get "images/liquid-cheetsheet/megrosen_dribbbleshots-coaster1.jpg" "https://images.squarespace-cdn.com/content/v1/6208991163f4f061421c8e94/8b5c4311-5022-4830-8bde-b3c546fa2d4c/megrosen_dribbbleshots-coaster1.jpg"
 get "images/liquid-cheetsheet/megrosen_dribbbleshots-coaster5.jpg" "https://images.squarespace-cdn.com/content/v1/6208991163f4f061421c8e94/d46b9960-495e-473c-b87f-62136fc3cf4b/megrosen_dribbbleshots-coaster5.jpg"
